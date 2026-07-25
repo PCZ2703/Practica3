@@ -1,0 +1,204 @@
+:root {
+    --brand-violet: #6d28d9;
+    --brand-violet-light: #a78bfa;
+    --brand-violet-soft: #f3eeff;
+    --brand-amber: #f59e0b;
+    --ink: #1f1533;
+    --ink-muted: #6b6280;
+}
+
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+body {
+    margin-bottom: 60px;
+    background: #f7f5fb;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: var(--ink);
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem rgba(109, 40, 217, 0.25);
+}
+
+/* Botones redondeados como estilo general */
+.btn {
+    border-radius: 50rem;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: var(--brand-violet);
+    border-color: var(--brand-violet);
+}
+
+    .btn-primary:hover,
+    .btn-primary:focus {
+        background-color: #5b21b6;
+        border-color: #5b21b6;
+    }
+
+.btn-outline-primary {
+    color: var(--brand-violet);
+    border-color: var(--brand-violet);
+}
+
+    .btn-outline-primary:hover {
+        background-color: var(--brand-violet);
+        border-color: var(--brand-violet);
+    }
+
+/* Navbar con degradado violeta, reemplaza a bg-primary */
+.navbar-clinica {
+    background: linear-gradient(120deg, #6d28d9 0%, #8b5cf6 100%);
+    box-shadow: 0 8px 24px rgba(109, 40, 217, 0.25);
+}
+
+    .navbar-clinica .nav-link {
+        border-radius: 50rem;
+        padding: 0.4rem 0.9rem;
+        transition: background-color 0.15s ease-in-out;
+    }
+
+        .navbar-clinica .nav-link:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+        }
+
+    .navbar-clinica .navbar-brand {
+        font-weight: 700;
+        letter-spacing: 0.02em;
+    }
+
+/* Hero panel con patron de circulos en vez del degradado diagonal plano */
+.hero-panel {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #6d28d9 0%, #a78bfa 100%);
+    color: white;
+    border-radius: 1.25rem;
+    box-shadow: 0 20px 40px rgba(109, 40, 217, 0.22);
+}
+
+    .hero-panel::before {
+        content: "";
+        position: absolute;
+        top: -60px;
+        right: -60px;
+        width: 220px;
+        height: 220px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-panel::after {
+        content: "";
+        position: absolute;
+        bottom: -80px;
+        right: 120px;
+        width: 160px;
+        height: 160px;
+        border-radius: 50%;
+        background: rgba(245, 158, 11, 0.15);
+    }
+
+    .hero-panel .badge.bg-light {
+        color: var(--brand-violet) !important;
+    }
+
+/* Stat cards con borde de color a la izquierda en vez de sombra plana */
+.stat-card {
+    background: white;
+    border-radius: 1rem;
+    border-left: 4px solid var(--brand-violet-light);
+    padding: 1.25rem;
+    box-shadow: 0 10px 24px rgba(109, 40, 217, 0.08);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+}
+
+.stat-icon {
+    font-size: 1.6rem;
+    width: 3rem;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.85rem;
+    background: var(--brand-violet-soft);
+    flex-shrink: 0;
+}
+
+.stat-label {
+    color: var(--ink-muted);
+    font-size: 0.9rem;
+}
+
+.stat-value {
+    color: var(--ink);
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.connection-preview {
+    white-space: pre-wrap;
+    word-break: break-word;
+    background: var(--brand-violet-soft);
+    border-radius: 0.75rem;
+    padding: 1rem;
+    color: var(--ink);
+}
+
+.table-card,
+.form-card {
+    background: white;
+    border-radius: 1.1rem;
+    box-shadow: 0 10px 26px rgba(109, 40, 217, 0.08);
+}
+
+    /* Cabecera de tablas con tinte violeta claro */
+    .table-card table thead {
+        background-color: var(--brand-violet-soft);
+    }
+
+        .table-card table thead th {
+            color: var(--brand-violet);
+            font-weight: 600;
+            border-bottom: none;
+        }
+
+.table-hover > tbody > tr:hover > * {
+    background-color: var(--brand-violet-soft);
+}
+
+/* Cards genericas (usadas en Home) con borde superior de color */
+.card {
+    border: none;
+    border-top: 3px solid var(--brand-violet-light);
+    border-radius: 0.9rem;
+}
+
+/* Badge de rol en el menu de usuario logueado */
+.navbar-clinica .badge.bg-light {
+    color: var(--brand-violet) !important;
+    font-weight: 600;
+}
